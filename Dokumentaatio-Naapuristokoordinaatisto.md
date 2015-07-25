@@ -1,0 +1,1 @@
+Lisää kuva, joka selittää indeksit ruudun naapurustotaulukossa
